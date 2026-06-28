@@ -1,0 +1,45 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --text: #111827;
+  --muted: #64748b;
+  --border: #dbe3ef;
+  --accent: #2563eb;
+  --danger: #dc2626;
+  --soft: #eef2f7;
+  --shadow: 0 20px 60px rgba(15, 23, 42, 0.08);
+}
+
+body[data-theme="dark"] {
+  --bg: #0f172a;
+  --surface: #111827;
+  --card: #182235;
+  --text: #f8fafc;
+  --muted: #94a3b8;
+  --border: #273449;
+  --accent: #60a5fa;
+  --danger: #f87171;
+  --soft: #1f2a3d;
+  --shadow: 0 20px 60px rgba(0, 0, 0, 0.22);
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input {
+  font-family: inherit;
+}

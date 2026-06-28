@@ -1,0 +1,28 @@
+.dashboard-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px;
+  background: var(--card);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.dashboard-card p {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.dashboard-card h3 {
+  margin: 0 0 8px;
+  font-size: 30px;
+}
+
+.dashboard-card span {
+  color: var(--muted);
+  font-size: 13px;
+}

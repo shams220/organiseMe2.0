@@ -1,0 +1,16 @@
+.empty-state {
+  border: 1px dashed var(--border);
+  border-radius: 8px;
+  padding: 34px;
+  text-align: center;
+  background: var(--card);
+}
+
+.empty-state h3 {
+  margin: 0 0 8px;
+}
+
+.empty-state p {
+  margin: 0;
+  color: var(--muted);
+}

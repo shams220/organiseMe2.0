@@ -1,0 +1,37 @@
+.protected-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: var(--bg);
+}
+
+.protected-card {
+  width: min(100%, 460px);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 32px;
+  background: #ffffff;
+  box-shadow: 0 24px 80px rgba(15, 23, 42, 0.1);
+}
+
+.protected-badge {
+  display: inline-flex;
+  border-radius: 999px;
+  padding: 6px 12px;
+  background: #eef2ff;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.protected-card h1 {
+  margin: 0 0 10px;
+}
+
+.protected-card p {
+  margin: 0 0 24px;
+  color: var(--muted);
+  line-height: 1.6;
+}

@@ -1,0 +1,27 @@
+.badge {
+  display: inline-flex;
+  border-radius: 999px;
+  padding: 5px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  background: var(--soft);
+  color: var(--text);
+}
+
+.badge.High,
+.badge.Pending {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.badge.Medium,
+.badge.In.Progress {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.badge.Low,
+.badge.Completed {
+  background: #dcfce7;
+  color: #166534;
+}

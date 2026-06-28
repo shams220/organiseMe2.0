@@ -1,0 +1,21 @@
+.textarea-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.textarea-group label {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.textarea-group textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 13px 14px;
+  background: var(--card);
+  color: var(--text);
+  resize: vertical;
+  outline: none;
+}

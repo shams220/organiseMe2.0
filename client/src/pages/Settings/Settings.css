@@ -1,0 +1,36 @@
+.settings-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 28px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+
+.settings-card h1 {
+  margin: 0 0 8px;
+}
+
+.settings-card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.settings-card button {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 16px;
+  background: var(--accent);
+  color: #ffffff;
+  cursor: pointer;
+}
+
+@media (max-width: 640px) {
+  .settings-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
