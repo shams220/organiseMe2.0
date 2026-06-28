@@ -31,15 +31,29 @@ app.use("/api/admin", require("./routes/adminRoute"));
 app.get("/", (req, res) => {
   res.status(200).send({
     success: true,
-    message: "MernCrud Server Running",
+    message: "OrganiseMe Server Running",
     data: null,
   });
 });
 
-//port
-const PORT = process.env.PORT || 8000;
 
-//listen
-app.listen(PORT, () => {
-  console.log(`Node Server Running on Port no ${PORT}`);
-});
+
+let PORT = parseInt(process.env.PORT, 10) || 8000;
+
+function startServer(port) {
+  const server = app.listen(port, () => {
+    console.log(`Node Server Running on Port no ${port}`);
+  });
+
+  server.on('error', (err) => {
+    if (err.code === 'EADDRINUSE') {
+      console.log(`Port ${port} is busy. Trying port ${port + 1}...`);
+      startServer(port + 1); 
+    } else {
+      console.error('Server error:', err);
+    }
+  });
+}
+
+
+startServer(PORT);

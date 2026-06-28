@@ -13,7 +13,7 @@ const Sidebar = () => {
 
   return (
     <aside className="sidebar">
-      <div className="sidebar-brand">MernCrud</div>
+      <div className="sidebar-brand">OrganiseMe</div>
       <nav>
         <NavLink to="/">Dashboard</NavLink>
         <NavLink to="/tasks">Tasks</NavLink>
