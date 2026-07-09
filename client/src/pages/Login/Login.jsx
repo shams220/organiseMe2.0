@@ -76,6 +76,10 @@ const Login = () => {
           <div className="auth-link-row">
             <Link to="/forgot-password">Forgot password?</Link>
           </div>
+          <div>
+            <p>alamshams8126@gmail.com</p>
+            <p>@Password123</p>
+          </div>
           <Button type="submit" loading={loading}>
             Login
           </Button>

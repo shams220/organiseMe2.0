@@ -1,5 +1,6 @@
 const bcrypt = require("bcrypt");
 const JWT = require("jsonwebtoken");
+
 const userModel = require("../models/userModel");
 const {
   generateAccessToken,
