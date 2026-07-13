@@ -42,7 +42,7 @@ const ForgotPassword = () => {
         onClose={() => setOpen(false)}
       >
         <p className="forgot-note">
-          Password reset backend will be added in later.
+          Password reset backend will be added later.
         </p>
       </Modal>
     </FormContainer>
